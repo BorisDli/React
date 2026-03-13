@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ReactVS2026/reactvs2026.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

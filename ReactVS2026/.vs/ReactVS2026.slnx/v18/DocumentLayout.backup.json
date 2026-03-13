@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Boris\\Downloads\\ReactVS2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47949751-66D6-FE13-2FF0-93AF33D557F0}|ReactVS2026\\reactvs2026.esproj|c:\\users\\boris\\downloads\\reactvs2026\\reactvs2026\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{47949751-66D6-FE13-2FF0-93AF33D557F0}|ReactVS2026\\reactvs2026.esproj|solutionrelative:reactvs2026\\src\\app.jsx||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.jsx",
+              "DocumentMoniker": "C:\\Users\\Boris\\Downloads\\ReactVS2026\\ReactVS2026\\src\\App.jsx",
+              "RelativeDocumentMoniker": "ReactVS2026\\src\\App.jsx",
+              "ToolTip": "C:\\Users\\Boris\\Downloads\\ReactVS2026\\ReactVS2026\\src\\App.jsx",
+              "RelativeToolTip": "ReactVS2026\\src\\App.jsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003663|",
+              "WhenOpened": "2026-01-24T12:10:25.459Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
